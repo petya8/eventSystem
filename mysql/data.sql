@@ -120,8 +120,8 @@ INSERT INTO `poll_votes` (`option_id`, `user_id`) VALUES
 --
 
 INSERT INTO `users` (`id`, `username`, `email`, `birthday_event`, `password_hash`) VALUES
-(1, 'radoslav', 'radoslavbotov1@gmail.com', 1, '$2y$10$wDUBuVFZn/pMeWo7SaiV/OehsJc66NFdHEbgRpRMSqsjgUoBOYohW'),
-(2, 'mark', 'mark.titorenkov@outlook.com', 2, '$2y$10$EX82855JmY.wJNIIgvcemu/tLG6rSkfbV3wHiulNka8p.q7LuiGwC'),
+(1, 'radoslav', 'radootov1@gmail.com', 1, '$2y$10$wDUBuVFZn/pMeWo7SaiV/OehsJc66NFdHEbgRpRMSqsjgUoBOYohW'),
+(2, 'mark', 'marov@outlook.com', 2, '$2y$10$EX82855JmY.wJNIIgvcemu/tLG6rSkfbV3wHiulNka8p.q7LuiGwC'),
 (3, 'petya', NULL, 3, '$2y$10$S6zkYQajUEh51bzqHUZmOumqU23cktVTSwwt13DVTjYlmjj7.djJO'),
 (4, 'messi', NULL, 4, '$2y$10$Fbgyav1H1Dy7zItBpWzoRuwzteR4XbwVwp9AxwPi0Ly8zDwm.EqSW'),
 (5, 'ronaldo', NULL, 5, '$2y$10$31I05JV7TIH0AwECz/jH7.ZfDV.r7j7NLIa7CrmYA6TV8gcUoGOym'),
