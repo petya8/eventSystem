@@ -1,0 +1,257 @@
+/* Workspace: rooms, desks, meetings */
+
+.workspace .actions {
+  display: flex;
+  gap: 0.5em;
+  align-items: center;
+}
+
+.workspace .actions form {
+  margin: 0;
+}
+
+.workspace .actions .btn {
+  width: unset;
+}
+
+.date-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  flex-wrap: wrap;
+}
+
+.date-nav input,
+.date-nav .btn {
+  width: unset !important;
+  padding: 0.5em 1em;
+  margin: 0.5em 0;
+}
+
+/* Day schedule grid */
+
+.schedule {
+  border: 1px solid #ddd;
+  border-radius: 0.5em;
+  overflow: hidden;
+}
+
+.schedule-row {
+  display: flex;
+  align-items: stretch;
+  border-top: 1px solid #ddd;
+}
+
+.schedule-row:first-child {
+  border-top: none;
+}
+
+.schedule-row.header {
+  background: var(--color-background-body);
+}
+
+.schedule-row .resource {
+  flex: 0 0 12em;
+  padding: 0.5em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.schedule-row .resource small {
+  color: #777;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.schedule-row .book {
+  flex: 0 0 4em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timeline,
+.timeline-scale {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 3em;
+}
+
+.timeline-scale {
+  min-height: 1.5em;
+}
+
+.timeline-scale span {
+  position: absolute;
+  top: 0.25em;
+  transform: translateX(-50%);
+  font-size: 0.75em;
+  color: #777;
+}
+
+.timeline .tick {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-left: 1px dashed #e3e3e3;
+}
+
+.timeline .block {
+  position: absolute;
+  top: 0.4em;
+  bottom: 0.4em;
+  padding: 0 0.4em;
+  border-radius: 0.3em;
+  font-size: 0.8em;
+  line-height: 2.2em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-decoration: none;
+  color: var(--color-text-accent);
+  background-color: var(--color-accent-inactive);
+}
+
+.timeline .block.mine {
+  background-color: var(--color-chat-bubble);
+}
+
+.timeline a.block:hover {
+  filter: brightness(1.15);
+}
+
+/* Lists of my bookings / invitees */
+
+.booking-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1em;
+  border: 1px solid var(--color-accent);
+  border-left-width: 0.4em;
+  border-radius: 0.5em;
+  margin: 0.75em 0;
+  padding: 0.75em 1em;
+}
+
+.booking-list li.status-organizer { border-left-color: var(--color-chat-bubble); }
+.booking-list li.status-accepted  { border-left-color: var(--color-text-confirm); }
+.booking-list li.status-declined  { border-left-color: var(--color-text-error); opacity: 0.7; }
+.booking-list li.status-pending   { border-left-color: orange; }
+
+.booking-list form,
+.row-actions form {
+  margin: 0;
+  display: flex;
+  gap: 0.5em;
+}
+
+.row-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.2em 0.6em;
+  border-radius: 1em;
+  font-size: 0.85em;
+  background: var(--color-background-body);
+}
+
+.btn.small {
+  width: unset !important;
+  padding: 0.4em 0.8em;
+  margin: 0;
+}
+
+.btn[disabled] {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.rsvp {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 1em;
+  background: var(--color-background-body);
+  border-radius: 0.5em;
+}
+
+/* Booking forms */
+
+.booking-layout {
+  display: flex;
+  gap: 2em;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.booking-form {
+  flex: 1 1 22em;
+  max-width: 30em;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea,
+.booking-form .select-dynamic,
+.booking-form .btn,
+.manage-forms input,
+.manage-forms .btn {
+  width: 100%;
+}
+
+.time-row {
+  display: flex;
+  gap: 1em;
+}
+
+.time-row label {
+  flex: 1 1 0;
+}
+
+.busy-list {
+  flex: 0 1 18em;
+  padding: 1em;
+  background: var(--color-background-body);
+  border-radius: 0.5em;
+}
+
+.busy-list:empty {
+  display: none;
+}
+
+.busy-list ul {
+  margin: 0.5em 0;
+}
+
+.busy-list li {
+  padding: 0.2em 0;
+}
+
+.manage-forms {
+  display: flex;
+  gap: 2em;
+  flex-wrap: wrap;
+}
+
+.manage-forms details {
+  flex: 1 1 18em;
+}
+
+.manage-forms summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+@media only screen and (max-width: 767px) {
+  .schedule-row .resource {
+    flex-basis: 7em;
+  }
+}

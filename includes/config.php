@@ -10,6 +10,10 @@ $config = [
   'polling_interval' => 1,
   'username_pattern' => '[a-zA-Z0-9]{3,50}',
   'group_pass_characters' => '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ',
+
+  // Workspace (rooms & desks) opening hours, HH:MM. Bookings must fit inside.
+  'workday_start' => '07:00',
+  'workday_end' => '21:00',
 ];
 
 ?>

@@ -38,6 +38,9 @@ function active($param) {
         <li>
           <a href="./users.php" <?php active("users") ?>>Users</a>
         </li>
+        <li>
+          <a href="./workspace.php" <?php active("workspace") ?>>Workspace</a>
+        </li>
       </ul>
       <ul>
         <li>
