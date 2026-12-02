@@ -97,3 +97,4 @@ INSERT IGNORE INTO `desks` (`name`, `location`) VALUES
 ('Desk B2', 'Floor 2, quiet zone'),
 ('Desk B3', 'Floor 2'),
 ('Desk B4', 'Floor 2');
+

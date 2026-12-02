@@ -357,3 +357,4 @@ function deleteDeskBooking($booking_id, $user_id) {
 }
 
 ?>
+
